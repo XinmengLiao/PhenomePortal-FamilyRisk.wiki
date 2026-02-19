@@ -6,7 +6,7 @@ This Wiki provides detailed tutorials for the core functions of FamilyRisk in te
 <br>
 
 ## 📊 Database
-[Database](https://www.phenomeportal.org/familyrisk)
+### [Database](https://github.com/XinmengLiao/PhenomePortal-FamilyRisk/wiki/Database)
 
 
 ## 👶 Newborn Screening 
