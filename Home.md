@@ -3,12 +3,11 @@
 FamilyRisk is a unified platform for genomic data anlaysis regarding carrier screening and newborn screening. It also integrates a comprehensive knowledge database for screening strategies, gene-disease panels, and clinical outcomes. \
 This Wiki provides detailed tutorials for the core functions of FamilyRisk in terms of carrier screening or newborn screening, helping you efficiently interpret the genomic data and create clinical reports. 
 
----
+<br>
 
 ## 📊 Database
 [Database](https://www.phenomeportal.org/familyrisk)
 
----
 
 ## 👶 Newborn Screening 
 
@@ -20,7 +19,6 @@ This Wiki provides detailed tutorials for the core functions of FamilyRisk in te
 
 ### [CNV/SV](https://github.com/XinmengLiao/PhenomePortal-FamilyRisk/wiki/Newborn-Screening-%E2%80%90-CNV-&-SV)
 
----
 
 ## 👫 Carrier Screening
 
